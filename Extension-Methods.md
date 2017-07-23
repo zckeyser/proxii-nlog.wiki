@@ -52,7 +52,7 @@ Logs a JSON object, either in one of several premade formats or via a function t
 
 The formats are:
 `LogDetailLevel.Low`:
-```json
+```js
 {
 // ISO 8601 date-time string (https://en.wikipedia.org/wiki/ISO_8601)
 timestamp: string
