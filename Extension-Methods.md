@@ -1,5 +1,7 @@
 - [LogBenchmark](#logbenchmark)
+- [LogBenchmarkObject](#logbenchmarkobject)
 - [LogCalls](#logcalls)
+- [LogCallsObject](#logcallsobject)
 
 ### LogBenchmark
 Logs a benchmark of each intercepted call, optionally taking a log level, message format and/or timing format. The timing format should be specified as according to [this documentation](https://docs.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-string).
