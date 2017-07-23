@@ -13,7 +13,12 @@ The message format string replaces the following:
 `%args%` with a comma-delimited list of arguments passed to the method for the benchmarked run
 
 ```cs
+var proxy = Proxii.Proxy<ILogBenchmarkTester, LogBenchmarkTester>()
+                              .LogBenchmark(LogLevel.Trace, "running %method% with arguments (%args%) took %timing% milliseconds", "F4")
+                              .Create();
 
+// logs something like "running Do(Int32 i) with arguments (1000) took 12.3456 milliseconds"
+proxy.Do(1000);
 ```
 
 ### LogCalls
@@ -32,4 +37,9 @@ The message format string replaces the following:
 `%args%` with a comma-delimited list of arguments passed to the method for the benchmarked run
 
 ```cs
+var proxy = Proxii.Proxy<IFoo, Foo>()
+                              .LogCalls(LogLevel.Trace, "this formatted message was called when intercepting %method% with arguments(%args%)")
+                              .Create();
+
+proxy.Do("foo", 10); // logs "this formatted message was called when intercepting Do(String s, Int32 i) with arguments (foo, 10)"
 ```
