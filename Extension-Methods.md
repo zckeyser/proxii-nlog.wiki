@@ -59,9 +59,6 @@ The formats are:
     // ISO 8601 date-time string (https://en.wikipedia.org/wiki/ISO_8601)
     timestamp: string
     class: string,
-    methodName: string,
-    methodSignature: string,
-    // comma delimited list
-    arguments: string
+    methodName: string
 }
 ```
