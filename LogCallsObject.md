@@ -1,6 +1,6 @@
 # LogCallsObject (coming in version 1.1)
 
-Logs a JSON object, either in one of several premade formats or via a function that returns a serializable 
+Logs a JSON object, either in one of several premade formats or via a function that returns a serializable object, given information about the call
 
 *Warning: this function can cause performance penalties when used in high detail mode due to the slowness of reflection, so it's advised to use not use high detail logging in production*
 
