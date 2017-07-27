@@ -30,19 +30,3 @@ The formats are:
     arguments: string
 }
 ```
-
-`LogDetailLevel.High`:
-
-```js
-{
-    // ISO 8601 date-time string (https://en.wikipedia.org/wiki/ISO_8601)
-    timestamp: string
-    class: string,
-    methodName: string,
-    methodSignature: string,
-    // comma delimited argument list
-    arguments: string,
-    // the object being proxied, serialized
-    callingObject: object
-}
-```
